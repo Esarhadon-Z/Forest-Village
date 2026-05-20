@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Выживание и Строительство</title>
+    <link rel="stylesheet" href="./src/index.css">
+  </head>
+  <body>
+    <div id="gameWrapper">
+      <div id="gameContainer">
+        <canvas id="bgCanvas" width="1280" height="720"></canvas>
+        <canvas id="gameCanvas" width="1280" height="720"></canvas>
+        <canvas id="uiCanvas" width="1280" height="720"></canvas>
+      </div>
+    </div>
+   
+    <!-- ===================================================== -->
+    <!-- SCRIPT LOADING ORDER (CRITICAL!) -->
+    <!-- ===================================================== -->
+
+    <!-- 1. Modules (independent) -->
+    <script src="./src/modules/resources.js"></script>
+    <script src="./src/modules/entities.js"></script>
+    <script src="./src/modules/buildings.js"></script>
+    <script src="./src/modules/world.js"></script>
+    <script src="./src/modules/sprites/humanSprite.js"></script>
+    <script src="./src/modules/sprites/nagaSprite.js"></script>
+    
+    <!-- 2. Core systems -->
+    <script src="./src/input.js"></script>
+    <script src="./src/physics.js"></script>
+    
+    <!-- 3. Game logic -->
+    <script src="./src/gameLogic.js"></script>
+    
+    <!-- 4. UI -->
+    <script src="./src/menu.js"></script>
+    
+    <!-- 5. Rendering -->
+    <script src="./src/gameCanvas.js"></script>
+    
+    <!-- 6. Entry point - must be last -->
+    <script src="./src/main.js"></script>
+
+  </body>
+</html>
